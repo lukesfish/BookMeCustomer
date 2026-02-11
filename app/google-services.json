@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321787441394",
+    "project_id": "bookme-customer",
+    "storage_bucket": "bookme-customer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321787441394:android:8a52398e52836b23bde06b",
+        "android_client_info": {
+          "package_name": "com.bookmebusiness.customerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCt5pWMy0HX19w2KzuplrbFcuWEmwyUKzM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
